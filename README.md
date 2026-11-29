@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Coleta de diários oficiais municipais
 
 O projeto coleta e verifica as edições de Macapá (AP) e Fortaleza (CE). A janela padrão inclui o dia da execução e os 59 dias anteriores, no horário de Brasília. A coleta entregue cobre **01/10/2026 a 29/11/2026**, com 37 documentos distintos em Macapá e 38 em Fortaleza. As datas exatas constam no inventário e no relatório.
@@ -47,3 +48,6 @@ A cobertura é aferida contra o catálogo oficial paginado. Em Fortaleza, 40 ent
 O estado Livewire de Macapá é a dependência mais frágil. Mudanças nos filtros ou nas ações de paginação podem interromper a coleta. Em Fortaleza, mudanças no contrato da busca podem invalidar as contagens. A revisão de OCR foi amostral. Com mais tempo, compararia as páginas sinalizadas com os PDFs originais para medir erros de transcrição.
 
 Usei IA para implementar e revisar coletores, extração e verificação. Durante a revisão, ajustei a organização dos arquivos, removi o filtro fixo de teste e conferi os logs e as duplicatas contra os metadados.
+=======
+# Sigalei-Desafio-Ingestao
+>>>>>>> 1fed0f8c855cf7555bf00c754fc753b87a9a1e87
